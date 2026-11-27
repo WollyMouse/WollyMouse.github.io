@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="de-CH">
 <head>
@@ -206,25 +205,26 @@ h1{
   margin:0;
 }
 
-/* Fünf Tierwelten */
+/* Einheitliche Auswahl: Tierwelten und Themen */
 .category-grid{
   display:grid;
-  grid-template-columns:repeat(5,minmax(0,1fr));
+  grid-template-columns:repeat(3,minmax(0,1fr));
   border-top:1px solid var(--line);
-  border-bottom:1px solid var(--line);
+  border-left:1px solid var(--line);
 }
 .category{
   display:flex;
   flex-direction:column;
   justify-content:center;
-  min-height:145px;
-  padding:23px 17px;
+  min-height:135px;
+  padding:22px 17px;
   text-align:center;
   border:0;
+  border-right:1px solid var(--line);
+  border-bottom:1px solid var(--line);
   background:transparent;
   transition:background .2s;
 }
-.category+.category{border-left:1px solid var(--line)}
 .category:hover,.category.active{background:#f1e9e5}
 .category strong{
   display:block;
@@ -239,7 +239,7 @@ h1{
   color:var(--muted);
 }
 
-/* Themenfilter und Produkte */
+/* Produktgalerie */
 .shop{
   background:var(--shop);
   padding:76px 0 82px;
@@ -593,8 +593,6 @@ footer{
 @media(max-width:950px){
   .product-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
   .category-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
-  .category:nth-child(4){border-left:0;border-top:1px solid var(--line)}
-  .category:nth-child(5){border-top:1px solid var(--line)}
 }
 @media(max-width:650px){
   body{font-size:16px}
@@ -616,20 +614,7 @@ footer{
   .favourite-info h3{font-size:17px}
   .favourite-info p{font-size:13px}
   .category-grid{grid-template-columns:1fr 1fr}
-  .category{min-height:120px;padding:17px 9px}
-  .category:nth-child(3){
-    border-left:0;
-    border-top:1px solid var(--line);
-  }
-  .category:nth-child(4){
-    border-left:1px solid var(--line);
-    border-top:1px solid var(--line);
-  }
-  .category:nth-child(5){
-    grid-column:1/-1;
-    border-left:0;
-    border-top:1px solid var(--line);
-  }
+  .category{min-height:115px;padding:16px 9px}
   .category strong{font-size:20px}
   .category small{font-size:12px}
   .shop{padding:55px 0}
@@ -745,25 +730,41 @@ footer{
     </div>
 
     <div class="category-grid">
-      <button class="category" data-world="Maus" onclick="setWorld('Maus')">
+      <button class="category active" data-category="Alle" onclick="setCategory('Alle')">
+        <strong>Alle Stücke</strong>
+        <small>Die gesamte Galerie entdecken</small>
+      </button>
+      <button class="category" data-category="Maus" onclick="setCategory('Maus')">
         <strong>Mäusewelt</strong>
         <small>Kleine Persönlichkeiten</small>
       </button>
-      <button class="category" data-world="Hase" onclick="setWorld('Hase')">
+      <button class="category" data-category="Hase" onclick="setCategory('Hase')">
         <strong>Hasenwelt</strong>
         <small>Langohren & Hasenfreunde</small>
       </button>
-      <button class="category" data-world="Hühner" onclick="setWorld('Hühner')">
+      <button class="category" data-category="Hühner" onclick="setCategory('Hühner')">
         <strong>Hühnerwelt</strong>
         <small>Federvieh & kleine Hühner</small>
       </button>
-      <button class="category" data-world="Bär" onclick="setWorld('Bär')">
+      <button class="category" data-category="Bär" onclick="setCategory('Bär')">
         <strong>Bärenwelt</strong>
         <small>Kuschelige Bärenfreunde</small>
       </button>
-      <button class="category" data-world="Schwein" onclick="setWorld('Schwein')">
+      <button class="category" data-category="Schwein" onclick="setCategory('Schwein')">
         <strong>Schweinewelt</strong>
         <small>Kleine Glücksschweine</small>
+      </button>
+      <button class="category" data-category="Ostern" onclick="setCategory('Ostern')">
+        <strong>Osterwelt</strong>
+        <small>Alles rund um Ostern</small>
+      </button>
+      <button class="category" data-category="Weihnachten" onclick="setCategory('Weihnachten')">
+        <strong>Weihnachtswelt</strong>
+        <small>Festliche Figuren & Winterzauber</small>
+      </button>
+      <button class="category" data-category="Geschenkideen" onclick="setCategory('Geschenkideen')">
+        <strong>Geschenkideen</strong>
+        <small>Kleine Freude für besondere Anlässe</small>
       </button>
     </div>
   </section>
@@ -775,19 +776,8 @@ footer{
         <div class="eyebrow">Mit Liebe ausgesucht</div>
         <h2 id="galleryTitle">Ein Blick in die Galerie</h2>
         <p id="galleryDescription">
-          Entdecke handgemachte Unikate und besondere Geschenkideen.
+          Wähle eine Welt und entdecke alle passenden handgemachten Lieblingsstücke.
         </p>
-      </div>
-
-      <div class="filters">
-        <button class="filter active" data-theme="Alle" onclick="setTheme('Alle')">Alle Stücke</button>
-        <button class="filter" data-theme="Ostern" onclick="setTheme('Ostern')">Ostern</button>
-        <button class="filter" data-theme="Weihnachten" onclick="setTheme('Weihnachten')">Weihnachten</button>
-        <button class="filter" data-theme="Geschenkideen" onclick="setTheme('Geschenkideen')">Geschenkideen</button>
-      </div>
-
-      <div class="theme-intro" id="themeDescription">
-        Wähle ein Thema oder stöbere durch alle Lieblingsstücke.
       </div>
 
       <div class="product-grid" id="productGrid"></div>
@@ -807,6 +797,9 @@ footer{
           Du hast eine eigene Idee oder möchtest eine Maus ganz nach
           deinen Vorstellungen? Sehr gerne!
         </p>
+
+
+
         <p>
           Gemeinsam schauen wir, was möglich ist. Jede Wunschmaus
           wird individuell angefertigt. Der Preis richtet sich nach
@@ -829,7 +822,7 @@ footer{
           Besondere Figuren und liebevolle Dekorationen für die
           gemütliche Jahreszeit.
         </p>
-        <a class="primary-link" href="#shop" onclick="setTheme('Weihnachten')">
+        <a class="primary-link" href="#shop" onclick="setCategory('Weihnachten')">
           Weihnachtsstücke ansehen
         </a>
       </div>
@@ -988,19 +981,22 @@ const products = [
   {img:"43.jpg",name:"Weihnachtsmänner",price:null,world:"Weitere Figuren",theme:"Weihnachten"}
 ];
 
+
+
+
 const cart = [];
-let selectedWorld = "Alle";
-let selectedTheme = "Alle";
+let selectedCategory = "Alle";
 
 const grid = document.getElementById("productGrid");
 
 function renderProducts(){
   grid.innerHTML = "";
 
+  const worldCategories = ["Maus","Hase","Hühner","Bär","Schwein"];
   const shown = products.filter(p => {
-    const worldMatches = selectedWorld === "Alle" || p.world === selectedWorld;
-    const themeMatches = selectedTheme === "Alle" || p.theme === selectedTheme;
-    return worldMatches && themeMatches;
+    if(selectedCategory === "Alle") return true;
+    if(worldCategories.includes(selectedCategory)) return p.world === selectedCategory;
+    return p.theme === selectedCategory;
   });
 
   if(!shown.length){
@@ -1072,62 +1068,46 @@ function renderProducts(){
   });
 }
 
-function setWorld(world){
-  selectedWorld = selectedWorld === world ? "Alle" : world;
-  updateFilters();
+function setCategory(category){
+  selectedCategory = category;
+  updateCategorySelection();
   renderProducts();
   document.getElementById("shop").scrollIntoView({behavior:"smooth"});
 }
 
-function setTheme(theme){
-  selectedTheme = theme;
-  updateFilters();
-  renderProducts();
-  document.getElementById("shop").scrollIntoView({behavior:"smooth"});
-}
-
-function updateFilters(){
+function updateCategorySelection(){
   document.querySelectorAll(".category").forEach(button => {
-    button.classList.toggle("active",button.dataset.world === selectedWorld);
+    button.classList.toggle("active",button.dataset.category === selectedCategory);
   });
 
-  document.querySelectorAll(".filter").forEach(button => {
-    button.classList.toggle("active",button.dataset.theme === selectedTheme);
-  });
-
-  document.getElementById("shop").dataset.theme = selectedTheme;
+  document.getElementById("shop").dataset.theme = selectedCategory;
 
   const titles = {
     Alle:"Ein Blick in die Galerie",
-    Ostern:"Osterfreude",
-    Weihnachten:"Weihnachtliche Lieblingsstücke",
+    Maus:"Die Mäusewelt",
+    Hase:"Die Hasenwelt",
+    Hühner:"Die Hühnerwelt",
+    Bär:"Die Bärenwelt",
+    Schwein:"Die Schweinewelt",
+    Ostern:"Die Osterwelt",
+    Weihnachten:"Die Weihnachtswelt",
     Geschenkideen:"Besondere Geschenkideen"
   };
 
   const descriptions = {
-    Alle:"Entdecke handgemachte Unikate und besondere Geschenkideen.",
-    Ostern:"Hasen, Hühner und kleine Überraschungen für die Osterzeit.",
-    Weihnachten:"Weihnachtsfiguren und liebevolle Kleinigkeiten für die Winterzeit.",
-    Geschenkideen:"Für Geburtstage, Hochzeiten, den Garten, Glückwünsche und viele andere besondere Anlässe."
+    Alle:"Entdecke alle handgemachten Unikate und besonderen Lieblingsstücke.",
+    Maus:"Alle Mäuse und Mäuse-Persönlichkeiten auf einen Blick.",
+    Hase:"Alle Hasen und Hasenfreunde auf einen Blick.",
+    Hühner:"Alle Hühner und kleinen Federvieh-Figuren auf einen Blick.",
+    Bär:"Alle kuscheligen Bärenfreunde auf einen Blick.",
+    Schwein:"Alle kleinen Glücksschweine auf einen Blick.",
+    Ostern:"Alle Osterstücke – unabhängig davon, zu welcher Tierwelt sie gehören.",
+    Weihnachten:"Alle Weihnachtsstücke – Mäuse, Bären und weitere festliche Figuren.",
+    Geschenkideen:"Besondere handgemachte Kleinigkeiten für Geburtstage und andere Anlässe."
   };
 
-  document.getElementById("galleryTitle").textContent = titles[selectedTheme];
-  document.getElementById("themeDescription").textContent = descriptions[selectedTheme];
-
-  if(selectedWorld !== "Alle"){
-    const worldNames = {
-      Maus:"Mäusewelt",
-      Hase:"Hasenwelt",
-      Hühner:"Hühnerwelt",
-      Bär:"Bärenwelt",
-      Schwein:"Schweinewelt"
-    };
-    document.getElementById("galleryDescription").textContent =
-      "Ausgewählte Stücke aus der " + worldNames[selectedWorld] + ".";
-  }else{
-    document.getElementById("galleryDescription").textContent =
-      "Entdecke handgemachte Unikate und besondere Geschenkideen.";
-  }
+  document.getElementById("galleryTitle").textContent = titles[selectedCategory];
+  document.getElementById("galleryDescription").textContent = descriptions[selectedCategory];
 }
 
 function updateCart(){
@@ -1223,7 +1203,7 @@ document.getElementById("orderForm").addEventListener("submit",function(e){
 
 renderProducts();
 updateCart();
-updateFilters();
+updateCategorySelection();
 </script>
 
 </body>
