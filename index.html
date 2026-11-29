@@ -431,6 +431,56 @@ h1{
 }
 .about-inner p{color:#766b65;font-size:15px}
 
+/* Märkte */
+.markets-section{
+  background:#f4efec;
+  padding:75px 0;
+}
+.markets-inner{
+  max-width:1240px;
+  margin:auto;
+  padding:0 30px;
+}
+.markets-intro{
+  text-align:center;
+  margin:-8px auto 35px;
+  color:var(--muted);
+  font-size:16px;
+}
+.market-grid{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:22px;
+  max-width:900px;
+  margin:0 auto;
+}
+.market-card{
+  background:var(--paper);
+  border:1px solid var(--line);
+  padding:28px;
+  text-align:center;
+}
+.market-card h3{
+  font-family:"Playfair Display",Georgia,serif;
+  font-size:24px;
+  margin:0 0 16px;
+}
+.market-date{
+  color:var(--accent);
+  font-weight:700;
+  margin-bottom:10px;
+}
+.market-details{
+  color:#716660;
+  font-size:15px;
+  margin:5px 0;
+}
+.market-location{
+  margin-top:14px;
+  font-weight:600;
+  color:#62514b;
+}
+
 /* Bestellung */
 .order-section{
   max-width:1240px;
@@ -642,6 +692,10 @@ footer{
   .qr-grid{gap:9px}
   .qr-card{padding:10px}
   .shipping{font-size:13px}
+  .markets-section{padding:55px 0}
+.markets-inner{padding:0 15px}
+.market-grid{grid-template-columns:1fr;gap:14px}
+.market-card{padding:24px 18px}
 }
 </style>
 </head>
