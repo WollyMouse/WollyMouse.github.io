@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#faf8f6">
 <title>Wolly Mouse – Handgemachte Lieblingsstücke</title>
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500&display=swap" rel="stylesheet">
@@ -19,8 +20,11 @@
   --line:#eae4e0;
   --shop:#f5f1ee;
 }
+
 *{box-sizing:border-box}
+
 html{scroll-behavior:smooth}
+
 body{
   margin:0;
   background:var(--bg);
@@ -29,6 +33,7 @@ body{
   font-size:16px;
   line-height:1.65;
 }
+
 button,input,textarea{font:inherit}
 button{cursor:pointer;color:inherit}
 a{color:inherit;text-decoration:none}
@@ -43,7 +48,6 @@ section{scroll-margin-top:25px}
   letter-spacing:.07em;
 }
 
-/* Kopfbereich: bewusst ohne Navigationsreiter */
 header{
   position:sticky;
   top:0;
@@ -52,6 +56,7 @@ header{
   backdrop-filter:blur(12px);
   border-bottom:1px solid var(--line);
 }
+
 .nav{
   max-width:1240px;
   margin:auto;
@@ -60,12 +65,14 @@ header{
   align-items:center;
   justify-content:space-between;
 }
+
 .brand{
   font-size:27px;
   font-weight:600;
   letter-spacing:-1.2px;
   line-height:1.1;
 }
+
 .brand small{
   display:block;
   margin-top:5px;
@@ -75,12 +82,14 @@ header{
   text-transform:uppercase;
   color:var(--muted);
 }
+
 .cart-button{
   border:0;
   background:none;
   font-size:14px;
   padding:8px 0;
 }
+
 .cart-button span{
   display:inline-grid;
   place-items:center;
@@ -92,12 +101,14 @@ header{
   font-size:12px;
 }
 
-/* Titelbild */
+/* TITELBILD */
+
 .hero{
   max-width:1240px;
   margin:auto;
   padding:28px 30px 65px;
 }
+
 .hero-panel{
   min-height:590px;
   position:relative;
@@ -106,17 +117,25 @@ header{
   background:#eee8e3 url("Titelbild.jpg") center/cover no-repeat;
   overflow:hidden;
 }
+
 .hero-panel:before{
   content:"";
   position:absolute;
   inset:0;
-  background:linear-gradient(90deg,rgba(250,248,246,.94),rgba(250,248,246,.76) 43%,rgba(250,248,246,.04));
+  background:linear-gradient(
+    90deg,
+    rgba(250,248,246,.94),
+    rgba(250,248,246,.76) 43%,
+    rgba(250,248,246,.04)
+  );
 }
+
 .hero-copy{
   position:relative;
   max-width:570px;
   padding:65px 7%;
 }
+
 .eyebrow{
   font-size:12px;
   letter-spacing:.16em;
@@ -124,10 +143,12 @@ header{
   font-weight:600;
   color:var(--accent);
 }
+
 h1,h2,h3{
   font-weight:500;
   line-height:1.2;
 }
+
 h1{
   font-family:"Playfair Display",Georgia,serif;
   font-size:clamp(46px,6vw,72px);
@@ -135,6 +156,7 @@ h1{
   color:#41413e;
   letter-spacing:-.04em;
 }
+
 .hero-copy p{
   max-width:420px;
   color:#5f5a55;
@@ -142,22 +164,26 @@ h1{
   margin:0;
 }
 
-/* Allgemeine Bereiche */
+/* ALLGEMEINE BEREICHE */
+
 .section-wrap{
   max-width:1240px;
   margin:auto;
   padding:0 30px 80px;
 }
+
 .section-head{
   text-align:center;
   margin-bottom:38px;
 }
+
 .section-head h2{
   font-family:"Playfair Display",Georgia,serif;
   font-size:clamp(32px,4vw,45px);
   margin:12px 0;
   letter-spacing:-.025em;
 }
+
 .section-head p{
   color:var(--muted);
   max-width:650px;
@@ -165,27 +191,33 @@ h1{
   font-size:15px;
 }
 
-/* Lieblingsstücke */
+/* LIEBLINGSSTÜCKE */
+
 .favourites{
   background:#f4efec;
   padding:65px 0 72px;
 }
+
 .favourites-inner{
   max-width:1240px;
   margin:auto;
   padding:0 30px;
 }
+
 .favourite-grid{
   display:grid;
   grid-template-columns:repeat(3,minmax(0,1fr));
   gap:24px;
 }
+
 .favourite-card{min-width:0}
+
 .favourite-photo{
   aspect-ratio:1/1.05;
   background:#eee7e2;
   overflow:hidden;
 }
+
 .favourite-photo img{
   width:100%;
   height:100%;
@@ -193,25 +225,31 @@ h1{
   display:block;
   transition:transform .4s;
 }
+
 .favourite-card:hover img{transform:scale(1.035)}
+
 .favourite-info{padding:15px 2px 0}
+
 .favourite-info h3{
   font-size:20px;
   margin:0 0 5px;
 }
+
 .favourite-info p{
   color:var(--muted);
   font-size:14px;
   margin:0;
 }
 
-/* Einheitliche Auswahl: Tierwelten und Themen */
+/* TIERWELTEN */
+
 .category-grid{
   display:grid;
   grid-template-columns:repeat(3,minmax(0,1fr));
   border-top:1px solid var(--line);
   border-left:1px solid var(--line);
 }
+
 .category{
   display:flex;
   flex-direction:column;
@@ -225,7 +263,12 @@ h1{
   background:transparent;
   transition:background .2s;
 }
-.category:hover,.category.active{background:#f1e9e5}
+
+.category:hover,
+.category.active{
+  background:#f1e9e5;
+}
+
 .category strong{
   display:block;
   font-family:"Playfair Display",Georgia,serif;
@@ -233,63 +276,40 @@ h1{
   font-weight:500;
   margin-bottom:6px;
 }
+
 .category small{
   display:block;
   font-size:13px;
   color:var(--muted);
 }
 
-/* Produktgalerie */
+/* PRODUKTGALERIE */
+
 .shop{
   background:var(--shop);
   padding:76px 0 82px;
   transition:background .3s;
 }
+
 .shop[data-theme="Ostern"]{background:#f5f1eb}
 .shop[data-theme="Weihnachten"]{background:#edf1eb}
 .shop[data-theme="Geschenkideen"]{background:#f4edf0}
 
-.theme-intro{
-  text-align:center;
-  margin:-12px auto 32px;
-  color:var(--muted);
-  font-size:14px;
-  max-width:620px;
-}
-.filters{
-  display:flex;
-  justify-content:center;
-  gap:12px;
-  flex-wrap:wrap;
-  margin:0 auto 38px;
-}
-.filter{
-  border:1px solid #dcd2cc;
-  background:rgba(255,255,255,.45);
-  color:#655b56;
-  padding:12px 22px;
-  min-height:48px;
-  font-size:15px;
-  font-weight:600;
-  transition:all .2s;
-}
-.filter:hover,.filter.active{
-  background:#655650;
-  border-color:#655650;
-  color:white;
-}
 .product-grid{
   display:grid;
   grid-template-columns:repeat(4,minmax(0,1fr));
   column-gap:24px;
   row-gap:42px;
 }
+
 .product{min-width:0}
+
 .product-photo{
   aspect-ratio:1/1.08;
   background:#eee8e3;
   overflow:hidden;
 }
+
 .product-photo img{
   width:100%;
   height:100%;
@@ -298,23 +318,31 @@ h1{
   cursor:zoom-in;
   transition:transform .4s;
 }
-.product:hover .product-photo img{transform:scale(1.035)}
+
+.product:hover .product-photo img{
+  transform:scale(1.035);
+}
+
 .product-info{padding:13px 1px 0}
+
 .product-tag{
   font-size:11px;
   letter-spacing:.12em;
   text-transform:uppercase;
   color:var(--accent);
 }
+
 .product h3{
   font-size:19px;
   margin:5px 0 8px;
 }
+
 .product-note{
   font-size:14px;
   color:var(--muted);
   margin:0 0 10px;
 }
+
 .product-bottom{
   display:flex;
   align-items:center;
@@ -322,11 +350,13 @@ h1{
   gap:9px;
   margin-top:10px;
 }
+
 .price{
   font-size:16px;
   color:#62514b;
   font-weight:700;
 }
+
 .add{
   border:0;
   background:#655650;
@@ -336,7 +366,9 @@ h1{
   font-size:13px;
   font-weight:600;
 }
+
 .add:hover{background:#8a7168}
+
 .no-results{
   text-align:center;
   color:var(--muted);
@@ -344,19 +376,26 @@ h1{
   grid-column:1/-1;
 }
 
-/* Wunschmaus */
+/* WUNSCHMAUS */
+
 .wish-section{
   max-width:1240px;
   margin:auto;
   padding:80px 30px;
 }
+
 .wish-panel{
   display:grid;
   grid-template-columns:1fr 1fr;
   background:#f1e9e5;
   align-items:center;
 }
-.wish-image{min-height:390px;height:100%}
+
+.wish-image{
+  min-height:390px;
+  height:100%;
+}
+
 .wish-image img{
   width:100%;
   height:100%;
@@ -364,13 +403,20 @@ h1{
   object-fit:cover;
   display:block;
 }
+
 .wish-copy{padding:45px 9%}
+
 .wish-copy h2{
   font-family:"Playfair Display",Georgia,serif;
   font-size:clamp(31px,4vw,43px);
   margin:12px 0;
 }
-.wish-copy p{color:#716660;font-size:15px}
+
+.wish-copy p{
+  color:#716660;
+  font-size:15px;
+}
+
 .primary-link{
   display:inline-flex;
   align-items:center;
@@ -383,70 +429,91 @@ h1{
   font-weight:600;
   margin-top:12px;
 }
+
 .primary-link:hover{background:#806d65}
 
-/* Weihnachtsgalerie */
+/* WEIHNACHTEN */
+
 .season{
   display:grid;
   grid-template-columns:.85fr 1.15fr;
   gap:55px;
   align-items:center;
 }
+
 .season-copy h2{
   font-family:"Playfair Display",Georgia,serif;
   font-size:clamp(31px,4vw,43px);
   margin:12px 0;
 }
-.season-copy p{color:var(--muted);font-size:15px}
+
+.season-copy p{
+  color:var(--muted);
+  font-size:15px;
+}
+
 .season-pics{
   display:grid;
   grid-template-columns:1fr 1fr;
   gap:12px;
 }
+
 .season-pics img{
   width:100%;
   height:210px;
   object-fit:cover;
 }
+
 .season-pics img:first-child{
   grid-column:span 2;
   height:285px;
 }
 
-/* Über uns */
+/* ÜBER UNS */
+
 .about{
   background:#f1eae6;
   padding:75px 0;
 }
+
 .about-inner{
   max-width:760px;
   margin:auto;
   text-align:center;
   padding:0 25px;
 }
+
 .about-inner h2{
   font-family:"Playfair Display",Georgia,serif;
   font-size:clamp(30px,4vw,42px);
   margin:13px 0;
 }
-.about-inner p{color:#766b65;font-size:15px}
 
-/* Märkte */
+.about-inner p{
+  color:#766b65;
+  font-size:15px;
+}
+
+/* MÄRKTE */
+
 .markets-section{
   background:#f4efec;
   padding:75px 0;
 }
+
 .markets-inner{
   max-width:1240px;
   margin:auto;
   padding:0 30px;
 }
+
 .markets-intro{
   text-align:center;
   margin:-8px auto 35px;
   color:var(--muted);
   font-size:16px;
 }
+
 .market-grid{
   display:grid;
   grid-template-columns:repeat(2,minmax(0,1fr));
@@ -454,92 +521,69 @@ h1{
   max-width:900px;
   margin:0 auto;
 }
+
 .market-card{
   background:var(--paper);
   border:1px solid var(--line);
   padding:28px;
   text-align:center;
 }
+
 .market-card h3{
   font-family:"Playfair Display",Georgia,serif;
   font-size:24px;
   margin:0 0 16px;
 }
+
 .market-date{
   color:var(--accent);
   font-weight:700;
   margin-bottom:10px;
 }
+
 .market-details{
   color:#716660;
   font-size:15px;
   margin:5px 0;
 }
+
 .market-location{
   margin-top:14px;
   font-weight:600;
   color:#62514b;
 }
-<!-- MÄRKTE -->
-<section class="markets-section" id="maerkte">
-  <div class="markets-inner">
 
-    <div class="section-head">
-      <div class="eyebrow">Persönlich vorbeikommen</div>
-      <h2>Märkte</h2>
-      <p class="markets-intro">
-        Handgemacht mit Herz, zum Verschenken, selber behalten und zum Schmunzeln!
-      </p>
-    </div>
+/* BESTELLUNG */
 
-    <div class="market-grid">
-
-      <article class="market-card">
-        <h3>Bummelsunntig Rorschach</h3>
-        <div class="market-date">Sonntag, 6. Dezember 2026</div>
-        <p class="market-details">11 bis 17 Uhr</p>
-        <p class="market-location">Stand 70 · nahe Neugasse</p>
-      </article>
-
-      <article class="market-card">
-        <h3>Weinfelder Adventsmarkt</h3>
-
-        <div class="market-date">Samstag, 12. Dezember 2026</div>
-        <p class="market-details">11 bis 21 Uhr</p>
-
-        <div class="market-date" style="margin-top:15px">
-          Sonntag, 13. Dezember 2026
-        </div>
-        <p class="market-details">11 bis 18 Uhr</p>
-
-        <p class="market-location">Stand in der Remise</p>
-      </article>
-
-    </div>
-  </div>
-</section>
-/* Bestellung */
 .order-section{
   max-width:1240px;
   margin:auto;
   padding:80px 30px;
 }
+
 .order-layout{
   display:grid;
   grid-template-columns:1.1fr .9fr;
   gap:25px;
   align-items:start;
 }
+
 .panel{
   background:var(--paper);
   padding:30px;
 }
+
 .panel h2{
   font-family:"Playfair Display",Georgia,serif;
   font-size:28px;
   margin:0 0 8px;
 }
-.muted{color:var(--muted);font-size:14px}
+
+.muted{
+  color:var(--muted);
+  font-size:14px;
+}
+
 #orderList{
   background:#f5f0ed;
   padding:15px;
@@ -548,7 +592,9 @@ h1{
   min-height:50px;
   white-space:pre-line;
 }
+
 form{display:grid;gap:13px}
+
 input,textarea{
   width:100%;
   padding:14px;
@@ -558,7 +604,12 @@ input,textarea{
   font-size:15px;
   border-radius:0;
 }
-textarea{min-height:100px;resize:vertical}
+
+textarea{
+  min-height:100px;
+  resize:vertical;
+}
+
 .submit-button{
   border:0;
   background:#655650;
@@ -568,19 +619,26 @@ textarea{min-height:100px;resize:vertical}
   font-size:15px;
   font-weight:600;
 }
+
 .qr-grid{
   display:grid;
   grid-template-columns:1fr 1fr;
   gap:14px;
   margin-top:20px;
 }
+
 .qr-card{
   background:#f5f0ed;
   padding:15px;
   text-align:center;
   font-size:13px;
 }
-.qr-card strong{display:block;margin-bottom:10px}
+
+.qr-card strong{
+  display:block;
+  margin-bottom:10px;
+}
+
 .qr-card img{
   width:100%;
   max-width:175px;
@@ -588,11 +646,13 @@ textarea{min-height:100px;resize:vertical}
   object-fit:contain;
   background:white;
 }
+
 .shipping{
   font-size:14px;
   color:var(--muted);
   margin-top:17px;
 }
+
 footer{
   background:#57504d;
   color:#f7f3ef;
@@ -601,7 +661,8 @@ footer{
   font-size:13px;
 }
 
-/* Warenkorb */
+/* WARENKORB */
+
 .cart-drawer{
   position:fixed;
   right:20px;
@@ -615,14 +676,26 @@ footer{
   z-index:60;
   display:none;
 }
+
 .cart-drawer.open{display:block}
+
 .cart-head{
   display:flex;
   justify-content:space-between;
   align-items:center;
 }
-.cart-head h3{font-size:23px;margin:0}
-.close{border:0;background:none;font-size:28px}
+
+.cart-head h3{
+  font-size:23px;
+  margin:0;
+}
+
+.close{
+  border:0;
+  background:none;
+  font-size:28px;
+}
+
 .cart-row{
   display:flex;
   justify-content:space-between;
@@ -631,15 +704,28 @@ footer{
   border-bottom:1px solid var(--line);
   font-size:13px;
 }
+
 .remove{
   border:0;
   background:none;
   color:#9b7774;
   font-size:12px;
 }
-.cart-totals{padding:14px 0;line-height:2;font-size:14px}
+
+.cart-totals{
+  padding:14px 0;
+  line-height:2;
+  font-size:14px;
+}
+
 .cart-totals strong{font-size:16px}
-.empty{color:var(--muted);font-size:14px;padding:15px 0}
+
+.empty{
+  color:var(--muted);
+  font-size:14px;
+  padding:15px 0;
+}
+
 .drawer-link{
   display:inline-block;
   margin-top:8px;
@@ -649,7 +735,8 @@ footer{
   font-size:14px;
 }
 
-/* Bildansicht */
+/* BILDANSICHT */
+
 .image-viewer{
   position:fixed;
   inset:0;
@@ -660,12 +747,15 @@ footer{
   padding:25px;
   z-index:100;
 }
+
 .image-viewer.open{display:flex}
+
 .image-viewer img{
   max-width:min(92vw,1100px);
   max-height:90vh;
   object-fit:contain;
 }
+
 .image-viewer button{
   position:absolute;
   right:25px;
@@ -676,63 +766,153 @@ footer{
   font-size:36px;
 }
 
-/* Mobile */
+/* TABLET */
+
 @media(max-width:950px){
-  .product-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
-  .category-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .product-grid{
+    grid-template-columns:repeat(3,minmax(0,1fr));
+  }
+
+  .category-grid{
+    grid-template-columns:repeat(3,minmax(0,1fr));
+  }
 }
+
+/* MOBILE */
+
 @media(max-width:650px){
   body{font-size:16px}
+
   .top-note{font-size:11px}
+
   .nav{padding:13px 16px}
+
   .brand{font-size:24px}
+
   .hero{padding:14px 12px 50px}
-  .hero-panel{min-height:470px;background-position:62% center}
-  .hero-panel:before{
-    background:linear-gradient(90deg,rgba(250,248,246,.95),rgba(250,248,246,.79) 78%,rgba(250,248,246,.2));
+
+  .hero-panel{
+    min-height:470px;
+    background-position:62% center;
   }
+
+  .hero-panel:before{
+    background:linear-gradient(
+      90deg,
+      rgba(250,248,246,.95),
+      rgba(250,248,246,.79) 78%,
+      rgba(250,248,246,.2)
+    );
+  }
+
   .hero-copy{padding:35px 21px}
+
   .hero-copy p{font-size:15px}
-  .section-wrap,.order-section{padding-left:15px;padding-right:15px}
+
+  .section-wrap,
+  .order-section{
+    padding-left:15px;
+    padding-right:15px;
+  }
+
   .favourites{padding:55px 0}
+
   .favourites-inner{padding:0 15px}
-  .favourite-grid{grid-template-columns:1fr 1fr;gap:20px 12px}
-  .favourite-card:last-child{grid-column:1/-1;max-width:70%;margin:auto}
+
+  .favourite-grid{
+    grid-template-columns:1fr 1fr;
+    gap:20px 12px;
+  }
+
+  .favourite-card:last-child{
+    grid-column:1/-1;
+    max-width:70%;
+    margin:auto;
+  }
+
   .favourite-info h3{font-size:17px}
   .favourite-info p{font-size:13px}
-  .category-grid{grid-template-columns:1fr 1fr}
-  .category{min-height:115px;padding:16px 9px}
+
+  .category-grid{
+    grid-template-columns:1fr 1fr;
+  }
+
+  .category{
+    min-height:115px;
+    padding:16px 9px;
+  }
+
   .category strong{font-size:20px}
   .category small{font-size:12px}
+
   .shop{padding:55px 0}
-  .filters{gap:9px;margin-bottom:27px}
-  .filter{padding:12px 15px;min-height:48px;font-size:15px}
-  .product-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:29px 12px}
+
+  .product-grid{
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:29px 12px;
+  }
+
   .product-info{padding-top:10px}
   .product h3{font-size:17px}
   .product-tag{font-size:10px}
   .product-note{font-size:13px}
   .price{font-size:15px}
-  .add{font-size:12px;padding:10px 9px;min-height:43px}
-  .product-bottom{align-items:flex-start;flex-direction:column}
+
+  .add{
+    font-size:12px;
+    padding:10px 9px;
+    min-height:43px;
+  }
+
+  .product-bottom{
+    align-items:flex-start;
+    flex-direction:column;
+  }
+
   .wish-section{padding:55px 15px}
+
   .wish-panel{grid-template-columns:1fr}
-  .wish-image,.wish-image img{min-height:280px;height:280px}
+
+  .wish-image,
+  .wish-image img{
+    min-height:280px;
+    height:280px;
+  }
+
   .wish-copy{padding:30px 23px 35px}
-  .season{grid-template-columns:1fr;gap:25px}
+
+  .season{
+    grid-template-columns:1fr;
+    gap:25px;
+  }
+
   .season-pics img{height:145px}
   .season-pics img:first-child{height:205px}
+
   .about{padding:55px 0}
+
   .order-layout{grid-template-columns:1fr}
+
   .panel{padding:21px}
-  .cart-drawer{right:10px;top:72px}
+
+  .cart-drawer{
+    right:10px;
+    top:72px;
+  }
+
   .qr-grid{gap:9px}
   .qr-card{padding:10px}
   .shipping{font-size:13px}
+
   .markets-section{padding:55px 0}
-.markets-inner{padding:0 15px}
-.market-grid{grid-template-columns:1fr;gap:14px}
-.market-card{padding:24px 18px}
+  .markets-inner{padding:0 15px}
+
+  .market-grid{
+    grid-template-columns:1fr;
+    gap:14px;
+  }
+
+  .market-card{padding:24px 18px}
 }
 </style>
 </head>
@@ -749,6 +929,7 @@ footer{
       Wolly Mouse
       <small>mit Liebe handgemacht</small>
     </a>
+
     <button class="cart-button" onclick="toggleCart()">
       Warenkorb <span id="cartCount">0</span>
     </button>
@@ -758,6 +939,7 @@ footer{
 <main id="start">
 
   <!-- TITELBILD -->
+
   <section class="hero">
     <div class="hero-panel">
       <div class="hero-copy">
@@ -772,6 +954,7 @@ footer{
   </section>
 
   <!-- LIEBLINGSSTÜCKE -->
+
   <section class="favourites" id="lieblingsstuecke">
     <div class="favourites-inner">
       <div class="section-head">
@@ -779,6 +962,7 @@ footer{
       </div>
 
       <div class="favourite-grid">
+
         <article class="favourite-card">
           <div class="favourite-photo">
             <img src="14.jpg" alt="Zehn kleine Hühner in einer Box" loading="lazy">
@@ -808,12 +992,15 @@ footer{
             <p>Die Figuren sind nur ca. 5 cm gross.</p>
           </div>
         </article>
+
       </div>
     </div>
   </section>
 
-  <!-- TIERWELTEN -->
+  <!-- TIERWELTEN UND THEMEN -->
+
   <section id="welten" class="section-wrap" style="padding-top:75px">
+
     <div class="section-head">
       <div class="eyebrow">Stöbern & entdecken</div>
       <h2>Unsere kleinen Welten</h2>
@@ -821,48 +1008,61 @@ footer{
     </div>
 
     <div class="category-grid">
+
       <button class="category active" data-category="Alle" onclick="setCategory('Alle')">
         <strong>Alle Stücke</strong>
         <small>Die gesamte Galerie entdecken</small>
       </button>
+
       <button class="category" data-category="Maus" onclick="setCategory('Maus')">
         <strong>Mäusewelt</strong>
         <small>Kleine Persönlichkeiten</small>
       </button>
+
       <button class="category" data-category="Hase" onclick="setCategory('Hase')">
         <strong>Hasenwelt</strong>
         <small>Langohren & Hasenfreunde</small>
       </button>
+
       <button class="category" data-category="Hühner" onclick="setCategory('Hühner')">
         <strong>Hühnerwelt</strong>
         <small>Federvieh & kleine Hühner</small>
       </button>
+
       <button class="category" data-category="Bär" onclick="setCategory('Bär')">
         <strong>Bärenwelt</strong>
         <small>Kuschelige Bärenfreunde</small>
       </button>
+
       <button class="category" data-category="Schwein" onclick="setCategory('Schwein')">
         <strong>Schweinewelt</strong>
         <small>Kleine Glücksschweine</small>
       </button>
+
       <button class="category" data-category="Ostern" onclick="setCategory('Ostern')">
         <strong>Osterwelt</strong>
         <small>Alles rund um Ostern</small>
       </button>
+
       <button class="category" data-category="Weihnachten" onclick="setCategory('Weihnachten')">
         <strong>Weihnachtswelt</strong>
         <small>Festliche Figuren & Winterzauber</small>
       </button>
+
       <button class="category" data-category="Geschenkideen" onclick="setCategory('Geschenkideen')">
         <strong>Geschenkideen</strong>
         <small>Kleine Freude für besondere Anlässe</small>
       </button>
+
     </div>
   </section>
 
-  <!-- THEMEN UND PRODUKTE -->
+  <!-- PRODUKTGALERIE -->
+
   <section id="shop" class="shop" data-theme="Alle">
+
     <div class="section-wrap" style="padding-bottom:0">
+
       <div class="section-head">
         <div class="eyebrow">Mit Liebe ausgesucht</div>
         <h2 id="galleryTitle">Ein Blick in die Galerie</h2>
@@ -872,74 +1072,135 @@ footer{
       </div>
 
       <div class="product-grid" id="productGrid"></div>
+
     </div>
   </section>
 
   <!-- WUNSCHMAUS -->
+
   <section class="wish-section" id="wunschmaus">
+
     <div class="wish-panel">
+
       <div class="wish-image">
         <img src="22_1.jpg" alt="Individuell gestaltete Wunschmaus" loading="lazy">
       </div>
+
       <div class="wish-copy">
         <div class="eyebrow">Ganz persönlich</div>
         <h2>Deine eigene Wunschmaus</h2>
+
         <p>
           Du hast eine eigene Idee oder möchtest eine Maus ganz nach
           deinen Vorstellungen? Sehr gerne!
         </p>
-
-
 
         <p>
           Gemeinsam schauen wir, was möglich ist. Jede Wunschmaus
           wird individuell angefertigt. Der Preis richtet sich nach
           deinen Wünschen und ist auf Anfrage erhältlich.
         </p>
+
         <a class="primary-link" href="#bestellen" onclick="prepareWish()">
           Eigene Idee anfragen
         </a>
       </div>
+
     </div>
   </section>
 
   <!-- WEIHNACHTEN -->
+
   <section class="section-wrap" style="padding-top:10px">
+
     <div class="season">
+
       <div class="season-copy">
         <div class="eyebrow">Eine kleine Portion Winterzauber</div>
         <h2>Handgemachte Weihnachtsfreude</h2>
+
         <p>
           Besondere Figuren und liebevolle Dekorationen für die
           gemütliche Jahreszeit.
         </p>
+
         <a class="primary-link" href="#shop" onclick="setCategory('Weihnachten')">
           Weihnachtsstücke ansehen
         </a>
       </div>
+
       <div class="season-pics">
         <img src="42.jpg" alt="Handgemachte Weihnachtsfiguren" loading="lazy">
         <img src="43.jpg" alt="Weihnachtliche Figuren" loading="lazy">
         <img src="38.jpg" alt="Weihnachtliche Dekoration" loading="lazy">
       </div>
+
     </div>
   </section>
 
   <!-- ÜBER WOLLY MOUSE -->
+
   <section class="about">
+
     <div class="about-inner">
       <div class="eyebrow">Von Hand gemacht, von Herzen verschenkt</div>
+
       <h2>Jedes Stück erzählt seine eigene kleine Geschichte.</h2>
+
       <p>
         Hinter Wolly Mouse steckt die Freude am Kreativsein:
         ausprobieren, tüfteln, gestalten und aus Wolle und kleinen
         Details etwas Eigenes entstehen lassen. Schön, dass du da bist!
       </p>
     </div>
+
+  </section>
+
+  <!-- MÄRKTE -->
+
+  <section class="markets-section" id="maerkte">
+
+    <div class="markets-inner">
+
+      <div class="section-head">
+        <div class="eyebrow">Persönlich vorbeikommen</div>
+        <h2>Märkte</h2>
+        <p class="markets-intro">
+          Handgemacht mit Herz, zum Verschenken, selber behalten und zum Schmunzeln!
+        </p>
+      </div>
+
+      <div class="market-grid">
+
+        <article class="market-card">
+          <h3>Bummelsunntig Rorschach</h3>
+          <div class="market-date">Sonntag, 6. Dezember 2026</div>
+          <p class="market-details">11 bis 17 Uhr</p>
+          <p class="market-location">Stand 70 · nahe Neugasse</p>
+        </article>
+
+        <article class="market-card">
+          <h3>Weinfelder Adventsmarkt</h3>
+
+          <div class="market-date">Samstag, 12. Dezember 2026</div>
+          <p class="market-details">11 bis 21 Uhr</p>
+
+          <div class="market-date" style="margin-top:15px">
+            Sonntag, 13. Dezember 2026
+          </div>
+          <p class="market-details">11 bis 18 Uhr</p>
+
+          <p class="market-location">Stand in der Remise</p>
+        </article>
+
+      </div>
+    </div>
   </section>
 
   <!-- BESTELLUNG -->
+
   <section id="bestellen" class="order-section">
+
     <div class="section-head">
       <div class="eyebrow">Dein Lieblingsstück gefunden?</div>
       <h2>So einfach geht's</h2>
@@ -947,8 +1208,10 @@ footer{
     </div>
 
     <div class="order-layout">
+
       <div class="panel">
         <h2>Deine Bestellung</h2>
+
         <p class="muted">
           Deine ausgewählten Artikel werden automatisch mitgeschickt.
           Für individuelle Wünsche kannst du uns eine Nachricht hinterlassen.
@@ -957,37 +1220,52 @@ footer{
         <div id="orderList">Dein Warenkorb ist noch leer.</div>
 
         <form action="https://formspree.io/f/mreadjll" method="POST" id="orderForm">
+
           <input name="Name" placeholder="Dein Name" required>
+
           <input type="email" name="Email" placeholder="Deine E-Mail-Adresse" required>
+
           <textarea name="Adresse" placeholder="Lieferadresse (Schweiz oder Liechtenstein)" required></textarea>
+
           <textarea name="Nachricht" id="messageField" placeholder="Deine Nachricht oder individuelle Wunschidee (optional)"></textarea>
+
           <textarea name="Bestellung" id="hiddenOrder" hidden></textarea>
-          <button class="submit-button" type="submit">Anfrage / Bestellung absenden</button>
+
+          <button class="submit-button" type="submit">
+            Anfrage / Bestellung absenden
+          </button>
+
         </form>
       </div>
 
       <div class="panel">
+
         <h2>Zahlung</h2>
+
         <p class="muted">
           Bitte warte mit der Zahlung auf die Bestätigung deiner Bestellung
           und den definitiven Gesamtbetrag.
         </p>
 
         <div class="qr-grid">
+
           <div class="qr-card">
             <strong>TWINT</strong>
             <img src="QR-Code-Twint.jpg" alt="TWINT QR-Code">
           </div>
+
           <div class="qr-card">
             <strong>PayPal</strong>
             <img src="QR-Code-Paypal.jpg" alt="PayPal QR-Code">
           </div>
+
         </div>
 
         <p class="shipping">
           Versand ausschliesslich in die Schweiz und nach Liechtenstein.
           Versandkosten: 12 CHF.
         </p>
+
       </div>
     </div>
   </section>
@@ -1000,30 +1278,45 @@ footer{
 </footer>
 
 <!-- WARENKORB -->
+
 <aside class="cart-drawer" id="cartDrawer">
+
   <div class="cart-head">
     <h3>Dein Warenkorb</h3>
     <button class="close" onclick="toggleCart()" aria-label="Schliessen">×</button>
   </div>
-  <div id="cartItems"><div class="empty">Dein Warenkorb ist noch leer.</div></div>
+
+  <div id="cartItems">
+    <div class="empty">Dein Warenkorb ist noch leer.</div>
+  </div>
+
   <div class="cart-totals">
     <div>Zwischentotal: <strong><span id="subtotal">0</span> CHF</strong></div>
     <div>Versand: <span id="shipping">0</span> CHF</div>
     <div><strong>Total: <span id="cartTotal">0</span> CHF</strong></div>
   </div>
-  <a class="drawer-link" href="#bestellen" onclick="toggleCart()">Zur Bestellung</a>
+
+  <a class="drawer-link" href="#bestellen" onclick="toggleCart()">
+    Zur Bestellung
+  </a>
+
 </aside>
 
 <!-- BILDER VERGRÖSSERN -->
+
 <div class="image-viewer" id="imageViewer" onclick="closeImage()">
   <button aria-label="Bild schliessen" onclick="closeImage()">×</button>
   <img id="viewerImage" alt="Produktansicht">
 </div>
 
 <script>
+
 const SHIPPING = 12;
 
+/* PRODUKTE */
+
 const products = [
+
   {img:"1.jpg",name:"Rosalie Blumenmaus",price:25,world:"Maus",theme:"Geschenkideen"},
   {img:"2.jpg",name:"Bella Blumenmaus",price:25,world:"Maus",theme:"Geschenkideen"},
   {img:"3.jpg",name:"Wilma Wellness-Maus",price:25,world:"Maus",theme:"Geschenkideen"},
@@ -1064,30 +1357,47 @@ const products = [
   {img:"36.jpg",name:"Gans Gundula",price:19,world:"Weitere Figuren",theme:"Geschenkideen"},
   {img:"37.jpg",name:"Schwein Rosalie",price:19,world:"Schwein",theme:"Geschenkideen"},
   {img:"38.jpg",name:"Elch Haus",price:60,world:"Weitere Figuren",theme:"Weihnachten"},
-  {img:"39.jpg",name:"Div. Mutmacherli (Stck.)",price:6 ,world:"Weitere Figuren",theme:"Geschenkideen",note:"Die Figuren sind ca. 5 cm gross."},
-  {img:"40.jpg",name:"Mutmacherli verpackt (Stck.)",price:6 ,world:"Weitere Figuren",theme:"Geschenkideen"},
+  {img:"39.jpg",name:"Div. Mutmacherli (Stck.)",price:6,world:"Weitere Figuren",theme:"Geschenkideen",note:"Die Figuren sind ca. 5 cm gross."},
+  {img:"40.jpg",name:"Mutmacherli verpackt (Stck.)",price:6,world:"Weitere Figuren",theme:"Geschenkideen"},
   {img:"41.jpg",name:"Schneemann",price:7,world:"Weitere Figuren",theme:"Weihnachten"},
   {img:"42.jpg",name:"Engel",price:7,world:"Weitere Figuren",theme:"Weihnachten"},
   {img:"43.jpg",name:"Weihnachtsmänner",price:7,world:"Weitere Figuren",theme:"Weihnachten"},
   {img:"44.jpg",name:"Weihnachtsbäckerei",price:50,world:"Weitere Figuren",theme:"Weihnachten"}
+
 ];
 
-
-
+/* WARENKORB UND FILTER */
 
 const cart = [];
 let selectedCategory = "Alle";
 
 const grid = document.getElementById("productGrid");
 
+/*
+  FILTERLOGIK:
+  - Tierwelt: zeigt alle Produkte dieser Tierwelt.
+  - Ostern/Weihnachten/Geschenkideen: zeigt alle Produkte dieses Themas.
+  - Es wird immer nur ein Filter gleichzeitig verwendet.
+*/
+
 function renderProducts(){
+
   grid.innerHTML = "";
 
   const worldCategories = ["Maus","Hase","Hühner","Bär","Schwein"];
+
   const shown = products.filter(p => {
-    if(selectedCategory === "Alle") return true;
-    if(worldCategories.includes(selectedCategory)) return p.world === selectedCategory;
+
+    if(selectedCategory === "Alle"){
+      return true;
+    }
+
+    if(worldCategories.includes(selectedCategory)){
+      return p.world === selectedCategory;
+    }
+
     return p.theme === selectedCategory;
+
   });
 
   if(!shown.length){
@@ -1096,6 +1406,7 @@ function renderProducts(){
   }
 
   shown.forEach(p => {
+
     const card = document.createElement("article");
     card.className = "product";
 
@@ -1106,11 +1417,14 @@ function renderProducts(){
     img.src = p.img;
     img.alt = p.name;
     img.loading = "lazy";
+
     img.onerror = () => {
       img.style.opacity = ".15";
       img.alt = "Bilddatei nicht gefunden: " + p.img;
     };
+
     img.addEventListener("click",() => openImage(p.img));
+
     photo.appendChild(img);
 
     const info = document.createElement("div");
@@ -1132,43 +1446,73 @@ function renderProducts(){
 
     const price = document.createElement("span");
     price.className = "price";
-    price.textContent = p.price === null ? "Preis auf Anfrage" : p.price + " CHF";
+    price.textContent = p.price === null
+      ? "Preis auf Anfrage"
+      : p.price + " CHF";
 
     const add = document.createElement("button");
     add.className = "add";
-    add.textContent = p.price === null ? "Anfragen" : "In den Warenkorb";
+    add.textContent = p.price === null
+      ? "Anfragen"
+      : "In den Warenkorb";
 
     add.onclick = () => {
+
       if(p.price === null){
+
         document.getElementById("messageField").value =
-          "Ich interessiere mich für: " + p.name + " (" + p.img + "). Bitte sende mir weitere Informationen und den Preis.";
+          "Ich interessiere mich für: " + p.name +
+          " (" + p.img + "). Bitte sende mir weitere Informationen und den Preis.";
+
         document.getElementById("bestellen").scrollIntoView({behavior:"smooth"});
         return;
       }
+
       cart.push({name:p.name,price:p.price});
+
       updateCart();
+
       document.getElementById("cartDrawer").classList.add("open");
     };
 
     bottom.append(price,add);
+
     info.append(tag,title);
-    if(p.note) info.append(note);
+
+    if(p.note){
+      info.append(note);
+    }
+
     info.append(bottom);
+
     card.append(photo,info);
+
     grid.appendChild(card);
+
   });
 }
 
+/* KATEGORIEN AUSWÄHLEN */
+
 function setCategory(category){
+
   selectedCategory = category;
+
   updateCategorySelection();
   renderProducts();
+
   document.getElementById("shop").scrollIntoView({behavior:"smooth"});
 }
 
 function updateCategorySelection(){
+
   document.querySelectorAll(".category").forEach(button => {
-    button.classList.toggle("active",button.dataset.category === selectedCategory);
+
+    button.classList.toggle(
+      "active",
+      button.dataset.category === selectedCategory
+    );
+
   });
 
   document.getElementById("shop").dataset.theme = selectedCategory;
@@ -1197,16 +1541,24 @@ function updateCategorySelection(){
     Geschenkideen:"Besondere handgemachte Kleinigkeiten für Geburtstage und andere Anlässe."
   };
 
-  document.getElementById("galleryTitle").textContent = titles[selectedCategory];
-  document.getElementById("galleryDescription").textContent = descriptions[selectedCategory];
+  document.getElementById("galleryTitle").textContent =
+    titles[selectedCategory];
+
+  document.getElementById("galleryDescription").textContent =
+    descriptions[selectedCategory];
 }
 
+/* WARENKORB AKTUALISIEREN */
+
 function updateCart(){
+
   document.getElementById("cartCount").textContent = cart.length;
 
   const items = document.getElementById("cartItems");
   const order = document.getElementById("orderList");
+
   items.innerHTML = "";
+
   let subtotal = 0;
 
   if(!cart.length){
@@ -1214,6 +1566,7 @@ function updateCart(){
   }
 
   cart.forEach((item,index) => {
+
     subtotal += item.price;
 
     const row = document.createElement("div");
@@ -1225,6 +1578,7 @@ function updateCart(){
     const del = document.createElement("button");
     del.className = "remove";
     del.textContent = "Entfernen";
+
     del.onclick = () => {
       cart.splice(index,1);
       updateCart();
@@ -1232,6 +1586,7 @@ function updateCart(){
 
     row.append(name,del);
     items.appendChild(row);
+
   });
 
   const shipping = cart.length ? SHIPPING : 0;
@@ -1245,44 +1600,69 @@ function updateCart(){
     ? cart.map(x => x.name + " – " + x.price + " CHF").join("\n") +
       "\n\nVersand: " + shipping + " CHF\nTotal: " + total + " CHF"
     : "Dein Warenkorb ist noch leer.";
+
 }
 
 function toggleCart(){
   document.getElementById("cartDrawer").classList.toggle("open");
 }
 
+/* WUNSCHMAUS */
+
 function prepareWish(){
+
   document.getElementById("messageField").value =
     "Ich möchte gerne eine individuelle Wunschmaus anfragen. Meine Idee ist: ";
+
 }
 
+/* BILDER VERGRÖSSERN */
+
 function openImage(src){
+
   document.getElementById("viewerImage").src = src;
+
   document.getElementById("imageViewer").classList.add("open");
 }
 
 function closeImage(){
+
   document.getElementById("imageViewer").classList.remove("open");
 }
 
+/* TASTATUR */
+
 document.addEventListener("keydown",e => {
+
   if(e.key === "Escape"){
+
     closeImage();
+
     document.getElementById("cartDrawer").classList.remove("open");
+
   }
+
 });
 
+/* BESTELLFORMULAR */
+
 document.getElementById("orderForm").addEventListener("submit",function(e){
+
   const message = document.getElementById("messageField").value.trim();
 
   if(!cart.length && !message){
+
     e.preventDefault();
+
     alert("Bitte lege ein Stück in den Warenkorb oder schreibe uns eine Nachricht.");
+
     return;
   }
 
   const subtotal = cart.reduce((sum,item) => sum + item.price,0);
+
   const shipping = cart.length ? SHIPPING : 0;
+
   const total = subtotal + shipping;
 
   document.getElementById("hiddenOrder").value = cart.length
@@ -1290,11 +1670,15 @@ document.getElementById("orderForm").addEventListener("submit",function(e){
       cart.map(x => x.name + " (" + x.price + " CHF)").join("\n") +
       "\nVersand: " + shipping + " CHF\nTotal: " + total + " CHF"
     : "Individuelle Anfrage – keine Artikel im Warenkorb.";
+
 });
+
+/* SEITE INITIALISIEREN */
 
 renderProducts();
 updateCart();
 updateCategorySelection();
+
 </script>
 
 </body>
